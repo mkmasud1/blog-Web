@@ -1,0 +1,362 @@
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+    outline: 0;
+    font-weight: bold;
+}
+html{
+    background-color: #fafafa;
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    font-family: "Roboto", sans-serif;
+}
+body{
+    background-color: #fff;
+    width: 120rem;
+    max-width: 100%;
+    margin: auto;
+    box-shadow: 0.1rem 0.1rem o.1rem #c4c4c4,-0.1rem 0rem 0.1rem #c4c4c4;
+}
+/* <!-- header code is start  --> */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    color: #fff;
+    padding: 2rem 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    min-height: 5vh;
+}
+.logo_figure{
+    border: 1px solid #fff;
+
+}
+.logo{
+    font-size: 5rem;
+}
+#menu_icon{
+    display: none;
+}
+nav li{
+    display: inline-block;
+    margin-right: 2rem;
+    padding: 1rem;
+    transition: all 0.6s;
+}
+nav li:last-child{  
+      margin-right: 0;
+}
+nav li:hover{
+    background-color: #1913d5;
+    border-radius: 0.6rem;
+    
+
+}
+.nav_link{
+    text-transform: uppercase;
+    font-size: 1.8rem;
+    color: #fff;
+    cursor: pointer;
+}
+/* <!-- header code is end  --> */
+/* banner section start  */
+#blog_banner{
+    padding: 5rem 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 95vh;
+}
+.banner_img{
+    width: 50rem;
+    height: 45rem;
+    border: 0.3rem solid black;
+}
+#blog_banner article{
+    flex-basis: 50%;
+    margin: 1rem;
+}
+#blog_banner aside{
+    flex-basis: 50%;
+    text-align: center;
+}
+.banner_heading{
+    display: inline-block;
+    padding: 1rem;
+    font-size: 3rem;
+    margin-bottom: 1.4rem;
+    background-color: black;
+    color: #fff;
+   margin-left: 60px;
+}
+.banner_desc{
+    font-size: 1.8rem;
+   
+}
+
+
+/* banner section end  */
+
+/* <!-- about me section start  --> */
+/* card code start  */
+#blog_about{
+    min-height: 95vh;
+    padding: 5rem 1rem;
+    background-color: #4c4c4c;
+ 
+}
+.card_container{
+    display: flex;
+    align-items: center;
+}
+.card{
+    flex: 1;
+    border-radius: 0.6rem;
+    background-color: #a09d9d;
+    padding: 3rem 1rem;
+    margin: 2rem;
+    display: flex;
+    flex-direction: column;
+    transition:transform  0.6s;
+
+}
+.card:hover{
+    transform: scale(1.1);
+
+}
+.card_header{
+    font-size: 3rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+.card_desc{
+    padding: 0.4rem 0rem;
+    text-align: justify;
+    font-size: 1.6rem;
+    margin-bottom: 5rem;
+
+}
+.card_btn{
+    align-self: center;
+    width: 80%;
+}
+
+/* card code end  */
+/* <!-- about me section end  --> */
+
+
+/* <!-- archives section start  --> */
+#archives{
+    padding: 5rem 1rem;
+    min-height: 95vh;
+}
+.archive_img{
+    width: 100%;
+    height: 100%;
+    border-radius: 0.6rem;
+    transition:transform 0.6s ;
+
+
+}
+.archive_img:hover{
+    transform: scale(1.2);
+}
+.archives_container{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 2rem;
+    border-top: 0.1rem solid;
+    border-bottom: 0.1rem solid;
+}
+.archive_ul{
+    display: flex;
+    text-align: center;
+   
+}
+.archive_li{
+    margin: 2rem;
+}
+
+/* <!-- archives section end  --> */
+
+
+/* <!-- blog section start  --> */
+.blog_post_heading{
+    margin-bottom: 5rem;
+}
+.blog_post{
+    width: 70%;
+    display: flex;
+    margin: 1rem 0;
+    box-shadow: 1px 1px 1px #222,
+    -1px 0 1px #222;
+    transition: transform 0.8s;
+
+
+}
+.blog_post_aside{
+    flex: 1;
+}
+.blog_content{
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding: 1rem;
+    margin: 2rem;
+}
+.blog_post:hover{
+    transform: scale(1.1);
+
+}
+.blog_img{
+    width: 100%;
+    height: 100%;
+}
+.blog_heading{
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.blog_sub_heading{
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+.blog_desc{
+    font-size: 1.6rem;
+    text-align: justify;
+    margin-bottom: 1rem;
+}
+.blog_btn{
+    width: 30%;
+}
+/* <!-- blog section end  --> */
+/* contact code is start  */
+#contact_section{
+    background-color: #4c4c4c;
+    min-height: 90vh;
+}
+#contact_form{
+    padding: 1rem;
+    box-shadow: 1px 1px 1px #222,
+    -1px 0 1px #222;
+    margin: 1rem;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+.form_control{
+    margin-bottom: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.form_control label{
+    font-size: 1.6rem;
+    flex: 0.3;
+}
+input, textarea{
+    flex: 0.7;
+    width: 40rem;
+    font-size: 1.6rem;
+    padding: 2rem 1rem;
+    border: none;
+    border-radius: 0.6rem;
+}
+textarea{
+    resize: none;
+    height: 12vh;
+}
+.contact_btn{
+    width: 30%;
+  
+}
+.custom_contact_btn{
+    display: flex;
+    justify-content: flex-end;
+
+}
+
+/* contact code is end */
+/* footer code is start  */
+/* .nav_link1{
+    background-color: rebeccapurple;
+    color: red;
+} */
+footer{
+    background-color: black;
+    padding: 1rem;
+    color: #fff;
+    min-height: 5vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.copyright_text{
+    font-size: 2rem;
+}
+.footer_icon{
+    font-size: 2.5rem;
+}
+/* footer code is end  */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* common code  */
+.text_justify{
+    text-align: justify;
+}
+.section_heading{
+    font-size: 8rem;
+    text-align: center;
+    font-family: "Italianno", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+.text_white{
+    color: #fff;
+}
+.text_uppercase{
+    text-transform: uppercase;
+}
+.text_capitalize{
+    text-transform: capitalize;
+}
+.section_center{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 5rem 1rem;
+    min-height: 95vh;
+}
+.btn{
+    background-color: rgb(230,159,8);
+    border: none;
+    border-radius: 0.6rem;
+    box-shadow: 0.1rem 0.1rem 0.1rem #222;
+    cursor: pointer;
+    font-size: 1.6rem;
+    padding: 1rem;
+    letter-spacing: 0.1rem;
+    text-transform: uppercase;
+}

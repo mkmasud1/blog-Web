@@ -1,0 +1,192 @@
+/* for dextop */
+/* .col-1{width: 8.33%;}
+.col-2{width: 16.66%;}
+.col-3{width: 25%;}
+.col-4{width: 33.33%;}
+.col-5{width: 41.66%;}
+.col-6{width: 50%;}
+.col-7{width: 58.33%;}
+.col-8{width: 66.66%;}
+.col-9{width: 75%;}
+.col-10{width: 83.33%;}
+.col-11{width: 91.66%;}
+.col-12{width: 100%;}
+ */
+
+ /* [class*="col-"]{
+   float: left;
+ }
+
+
+ [class*="col-"]{
+    width: 100%;
+ } */
+
+
+/* for 570px */
+ @media(max-width:400px){
+    .banner_heading{
+        font-size: 1rem;
+        margin-left: 20px;
+    }
+    
+    
+}
+/* for 768px */
+@media(max-width:600px){
+    html{
+        font-size: 48.5%;
+    }
+    header{
+        flex-direction: column;
+        text-align: center;
+    }
+    #menu_icon{
+        display: block;
+        /* margin-top: 1.5rem; */
+        margin-left: 20px;
+        cursor: pointer;
+        
+    }
+    .hidden{
+        display: none;
+
+    }
+    nav ul{
+        padding-left: 2.5rem;
+
+    }
+    nav li{
+        display: block;
+        margin-right: 0;
+        margin: 1rem 0;
+    }
+    .logo{
+       display: flex;
+       justify-content: center;
+       margin-left: 30px;
+    }
+    #blog_banner{
+        min-width: auto;
+    }
+    #blog_banner article{
+        width: 90%;
+    }
+    .banner_heading{
+        font-size: 1rem;
+        margin-left: 20px;
+    }
+    .card_container{
+        width: 90%!important;
+       
+       
+        
+    }
+    #blog_about{
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+    }
+    .banner_img{
+        max-width: 100%;
+    }
+    .archive_ul{
+        flex-wrap: wrap;
+    }
+       .blog_post{
+        flex-direction: column;
+        margin-bottom: 3rem;
+        width: 90%;
+     }
+     #contact_form{
+        width: 90%;
+     }
+     .form_control{
+        flex-direction: column;
+     }
+     input, textarea{
+       max-width: 100%;
+    
+    }
+     .form_control label{
+        margin-bottom: 0.5rem;
+     }
+     footer{
+        flex-direction: column;
+     }
+     #menubar2{
+        display: flex;
+     }
+   
+   
+
+    
+
+
+    
+}
+/* for large screen  */
+@media(max-width:768px){
+    html{
+        font-size: 55.5%;
+
+    }
+    #blog_banner article{
+        width: 80%;
+
+    }
+    .banner_heading{
+        font-size: 1.8rem;
+        margin-left: 20px;
+    }
+    .card_container{
+        width: 80%!important;
+     }
+     #archives{
+        min-height: auto;
+     }
+     .blog_post{
+        flex-direction: column;
+        margin-bottom: 3rem;
+        width: 80%;
+     }
+     #contact_section{
+        min-height: auto;
+
+     }
+    
+
+
+    
+}
+
+
+
+@media(max-width:992px){
+    #blog_banner{
+        flex-direction: column;
+    }
+    #blog_banner article{
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 5rem;
+    }
+    .banner_heading{
+        font-size: 2.5rem;
+        margin-left: 20px;
+    }
+    .card_container{
+        width: 50%;
+        flex-direction: column;
+        flex-wrap: wrap;
+       
+        
+    }
+    
+  
+      
+   }
+
+
